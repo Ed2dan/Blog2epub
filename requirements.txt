@@ -1,0 +1,9 @@
+# YouTube transcripts
+yt-dlp>=2024.12.0
+youtube-transcript-api>=1.0.0
+
+# Article HTML parsing
+beautifulsoup4>=4.12.0
+
+# Dubbing
+edge-tts>=6.1.0
