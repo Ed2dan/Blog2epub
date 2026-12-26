@@ -1,7 +1,26 @@
-# Scraped data, HTML caches, and generated ebooks
+# Secrets
+.env
+.env.*
+api_keys.env
+*.pem
+
+# Scraped data, HTML caches, generated ebooks, transcripts, and translations
 data/
 output/
+raw/
+txt/
 *.epub
+*.mp3
+*.wav
+*.vtt
+*.zip
+*-checkpoint.json
+*-dialogue-turns.json
+*-zh.json
+*-zh.txt
+*-zh.html
+*-completeness.json
+*-source.json
 
 # Python
 __pycache__/
@@ -9,7 +28,6 @@ __pycache__/
 *$py.class
 .venv/
 venv/
-.env
 .pytest_cache/
 .mypy_cache/
 *.egg-info/
